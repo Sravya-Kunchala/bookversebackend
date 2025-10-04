@@ -1,0 +1,101 @@
+[
+  
+  {
+    "createdAt": "2025-10-04T13:14:07.937Z",
+    "_id": "6458f2c50370b02a2934d5fc",
+    "title": "Midnight's Children",
+    "thumbnail": "midnights-children.jpg",
+    "slug": "midnights-children",
+    "description": "Salman Rushdie's Booker Prize winner about children born at the stroke of midnight on India's independence, possessing magical powers.",
+    "stars": 5,
+    "category": [
+      "fiction",
+      "magical-realism"
+    ]
+  },
+  {
+    "createdAt": "2025-10-04T13:14:07.937Z",
+    "_id": "648ada707a15f23fa4ba9aa5",
+    "title": "A Suitable Boy",
+    "thumbnail": "a-suitable-boy.jpg",
+    "slug": "a-suitable-boy",
+    "description": "Vikram Seth's epic novel set in 1950s India, following four families as a mother searches for a suitable boy to marry her daughter.",
+    "stars": 5,
+    "category": [
+      "fiction",
+      "romance",
+      "historical"
+    ]
+  },
+  
+  {
+    "createdAt": "2025-10-04T13:14:07.937Z",
+    "_id": "649ae53ea7fa4c85582e7724",
+    "title": "Train to Pakistan",
+    "thumbnail": "train-to-pakistan.jpg",
+    "slug": "train-to-pakistan",
+    "description": "Khushwant Singh's powerful novel about the partition of India in 1947 and its impact on a small Punjab village.",
+    "stars": 5,
+    "category": [
+      "fiction",
+      "historical"
+    ]
+  },
+  
+  {
+    "createdAt": "2025-10-04T13:14:07.937Z",
+    "_id": "649ae855a7fa4c85582e7726",
+    "title": "The Namesake",
+    "thumbnail": "the-namesake.jpg",
+    "slug": "the-namesake",
+    "description": "Jhumpa Lahiri's novel about a Bengali family's immigrant experience in America and identity struggles.",
+    "stars": 4,
+    "category": [
+      "fiction",
+      "family"
+    ]
+  },
+  
+  {
+    "createdAt": "2025-10-04T13:14:07.937Z",
+    "_id": "649aeb1ca7fa4c85582e772b",
+    "title": "Shantaram",
+    "thumbnail": "shantaram.jpg",
+    "slug": "shantaram",
+    "description": "Gregory David Roberts' epic novel about an Australian fugitive who finds a new life in the slums of Mumbai.",
+    "stars": 4,
+    "category": [
+      "fiction",
+      "adventure"
+    ]
+  },
+  
+  
+  {
+    "createdAt": "2025-10-04T13:14:07.937Z",
+    "_id": "649aeb89a7fa4c85582e772e",
+    "title": "The Guide",
+    "thumbnail": "the-guide.jpg",
+    "slug": "the-guide",
+    "description": "R.K. Narayan's classic novel about a tour guide who becomes a spiritual guide, exploring themes of transformation.",
+    "stars": 5,
+    "category": [
+      "fiction",
+      "classic"
+    ]
+  },
+  
+  {
+    "createdAt": "2025-10-04T13:14:07.937Z",
+    "_id": "649aebcd7a7fa4c85582e7730",
+    "title": "Interpreter of Maladies",
+    "thumbnail": "interpreter-of-maladies.jpg",
+    "slug": "interpreter-of-maladies",
+    "description": "Jhumpa Lahiri's Pulitzer Prize-winning collection of short stories about the Indian and Indian-American experience.",
+    "stars": 5,
+    "category": [
+      "short-stories",
+      "fiction"
+    ]
+  }
+]
